@@ -119,10 +119,9 @@ const GAMES = [
   },
   {
     id: "mended",
-    img: "img/mended.jpg",
+    img: "img/mended.webp",
     color: "#d9b56c",
-    soon: true,
-    play: "https://instagram.com/chillfriendgames",
+    play: PLAY + "mended",
     privacy: "mended-privacy.html",
     players: "1",
     langs: "TR, EN",
@@ -131,6 +130,14 @@ const GAMES = [
     blurb: {
       tr: "Kırık müze eserlerinin parçalarını renklerine göre sırala, her eseri altın dikişlerle onar ve kendi müzeni kur. Gerçek müze koleksiyonlarından 150 eser seni bekliyor.",
       en: "Sort the fragments of broken museum pieces by color, mend each one with seams of gold and build your own museum. 150 artifacts from real museum collections are waiting."
+    },
+    long: {
+      tr: "Kırık bir eser masanda: parçalarını renklerine göre sırala, doğru yerlerine yerleştir ve çatlakları altın dikişlerle onar. Her bölümde gerçek müze koleksiyonlarından yeni bir eseri hayata döndür, yıldız ve altın topla, onardığın eserlerle kendi müzeni kur. Acele yok, süre baskısı yok; sadece sen ve parçalar.",
+      en: "A broken piece sits on your table: sort its fragments by color, set them in place and mend the cracks with seams of gold. Each level brings a new artifact from real museum collections back to life. Earn stars and coins and fill your own museum with everything you have mended. No rush, no timers; just you and the pieces."
+    },
+    how: {
+      tr: ["Kırık eserin parçalarını renklerine göre sırala.", "Tüm parçalar yerine oturunca eser altın dikişlerle onarılır.", "Onardığın eserleri müzene yerleştir, koleksiyonunu tamamla."],
+      en: ["Sort the broken artifact's fragments by color.", "When every piece is in place, the artifact is mended with gold.", "Display what you mend in your museum and complete the collection."]
     },
     shout: { tr: "parça parça, sabırla…", en: "piece by piece…" }
   },
