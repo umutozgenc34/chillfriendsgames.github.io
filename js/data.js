@@ -145,8 +145,7 @@ const GAMES = [
     id: "chickball",
     img: "img/chickball.jpg",
     color: "#f5c21b",
-    soon: true,
-    play: "https://instagram.com/chillfriendgames",
+    play: PLAY + "chickballmanager",
     privacy: "chickball-privacy.html",
     players: "1",
     langs: "TR, EN",
@@ -155,6 +154,14 @@ const GAMES = [
     blurb: {
       tr: "Civcivlerden oluşan bir futbol kulübünün başına geç. Kadronu kur, taktiğini çiz, transferde pazarlık yap, maçları canlı izle ve ligden kupalara kadar her şeyi kazan.",
       en: "Take charge of a football club full of chicks. Build your squad, draw up your tactics, haggle in the transfer market, watch your matches live and win everything from the league to the cups."
+    },
+    long: {
+      tr: "Civcivlerden oluşan bir kulübü devral ve onu zirveye taşı. Altı ülkenin liglerinde mücadele et, kadronu kur, dizilişini ve oyuncu rollerini belirle, pres ve savunma çizgisini ayarla. Transfer piyasasında teklif ver, gelen cevapları gelen kutundan takip et, sezon boyunca takvimi yönet. Maçları canlı izle, devrede taktik değiştir, oyuncu değişikliği yap ve basın toplantılarında konuş. Lig şampiyonluğundan kupalara kadar her şey senin elinde.",
+      en: "Take over a club full of chicks and lead it to the top. Compete in the leagues of six countries, build your squad, pick your formation and player roles, tune your press and defensive line. Bid in the transfer market, follow the replies in your inbox and manage the calendar across the whole season. Watch your matches live, change tactics on the fly, make substitutions and face the press. From the league title to the cups, it's all in your hands."
+    },
+    how: {
+      tr: ["Bir kulüp seç, kadronu ve taktiğini kur.", "Transferde teklif ver, antrenman ve takvimi yönet.", "Maçları canlı izle, gerektiğinde taktik ve oyuncu değiştir."],
+      en: ["Pick a club, set up your squad and tactics.", "Bid in the transfer market, manage training and the calendar.", "Watch matches live and change tactics or players when needed."]
     },
     shout: { tr: "hocam taktik ne?", en: "boss, what's the plan?" }
   },
