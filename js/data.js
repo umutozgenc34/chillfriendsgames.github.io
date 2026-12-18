@@ -185,5 +185,22 @@ const GAMES = [
       en: "Someone in your group sounds like they're reading a script. Finding them is up to you. We're working on it right now."
     },
     shout: { tr: "…yükleniyor", en: "…loading" }
+  },
+  {
+    id: "chessboxing",
+    img: "img/chessboxing.jpg",
+    color: "#cf3a28",
+    soon: true,
+    play: "https://instagram.com/chillfriendgames",
+    privacy: "chessboxing-privacy.html",
+    players: "1–2",
+    langs: "TR, EN, ES, IT, DE, FR, ZH, JA, KO",
+    name: { tr: "Chess Boxing Hero", en: "Chess Boxing Hero" },
+    genre: { tr: "Satranç ve boks", en: "Chess and boxing" },
+    blurb: {
+      tr: "Bir raunt satranç, bir raunt boks. Tahtada yenemediğini ringde nakavt et. Yakında Google Play'de.",
+      en: "One round of chess, one round of boxing. Whoever you can't beat on the board, knock out in the ring. Coming soon to Google Play."
+    },
+    shout: { tr: "şah… ve nakavt!", en: "check… and knockout!" }
   }
 ];

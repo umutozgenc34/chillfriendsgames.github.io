@@ -23,4 +23,5 @@ Raftaki kartuşlardan birini konsola sürükleyince TV açılıyor ve o oyunu an
 - Mini Gunners (yakında)
 - Mended (yakında)
 - Chickball Manager (yakında)
+- Chess Boxing Hero (yakında)
 - Who is the NPC? (yakında)
