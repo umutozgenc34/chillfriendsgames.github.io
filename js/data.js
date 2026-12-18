@@ -189,6 +189,7 @@ const GAMES = [
   {
     id: "chessboxing",
     img: "img/chessboxing.jpg",
+    icon: "img/chessboxing-icon.jpg",
     color: "#cf3a28",
     soon: true,
     play: "https://instagram.com/chillfriendgames",

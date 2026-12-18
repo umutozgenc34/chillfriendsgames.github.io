@@ -357,7 +357,7 @@
   function labelCarts() {
     carts.forEach((c) => {
       const g = byId[c.dataset.game];
-      c.querySelector("img").src = g.img;
+      c.querySelector("img").src = g.icon || g.img;
       c.querySelector("b").textContent = t(g.name);
       c.setAttribute("aria-label", T("cart.aria").replace("{}", t(g.name)));
       c.setAttribute("aria-pressed", String(c === current));
